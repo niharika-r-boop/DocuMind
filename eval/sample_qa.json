@@ -1,0 +1,12 @@
+[
+  {"question": "How many days of paid annual leave do employees get?", "expected_source": "company_leave_policy.md", "expected_keywords": ["24 days"]},
+  {"question": "How many unused annual leave days can be carried forward?", "expected_source": "company_leave_policy.md", "expected_keywords": ["10"]},
+  {"question": "When is a medical certificate required for sick leave?", "expected_source": "company_leave_policy.md", "expected_keywords": ["3 consecutive days"]},
+  {"question": "How long is paternity leave?", "expected_source": "company_leave_policy.md", "expected_keywords": ["15 days"]},
+  {"question": "How many days per week can I work from home?", "expected_source": "company_leave_policy.md", "expected_keywords": ["2 days"]},
+  {"question": "What is the minimum password length?", "expected_source": "it_security_guidelines.md", "expected_keywords": ["12 characters"]},
+  {"question": "Is multi-factor authentication mandatory for VPN?", "expected_source": "it_security_guidelines.md", "expected_keywords": ["mandatory"]},
+  {"question": "Within how many hours must a lost laptop be reported?", "expected_source": "it_security_guidelines.md", "expected_keywords": ["2 hours"]},
+  {"question": "What should I do with a suspicious phishing email?", "expected_source": "it_security_guidelines.md", "expected_keywords": ["Report Phishing"]},
+  {"question": "Can confidential data be uploaded to public AI tools?", "expected_source": "it_security_guidelines.md", "expected_keywords": ["never"]}
+]
